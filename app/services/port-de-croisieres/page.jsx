@@ -229,7 +229,15 @@ export default function PortDeCroisieres() {
             >
               aéroport Marseille Provence
             </Link>
-            , la gare Saint-Charles, votre hôtel ou le centre-ville.
+            , la gare Saint-Charles, votre hôtel ou le centre-ville. Pour
+            organiser{" "}
+            <Link
+              href="/"
+              className="font-semibold text-cyan-700 underline-offset-2 hover:underline"
+            >
+              votre transfert vers l&apos;aéroport de Marseille
+            </Link>{" "}
+            depuis le port, passez aussi par l&apos;accueil.
           </p>
           <p className="mb-4">
             Nos chauffeurs connaissent les accès aux différents terminaux de{" "}
@@ -243,7 +251,7 @@ export default function PortDeCroisieres() {
               href="/services/van-8-places"
               className="font-semibold text-cyan-700 underline-offset-2 hover:underline"
             >
-              van 8 places
+              transport en van à Marseille
             </Link>{" "}
             peut être proposé selon disponibilité afin de faciliter votre
             arrivée au <strong>port de croisière de Marseille</strong>.

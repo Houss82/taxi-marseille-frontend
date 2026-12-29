@@ -39,7 +39,7 @@ Commencez par lister **toutes les arrivées**, pas seulement « le premier jour 
 - Des participants déjà sur place (hôtel) et d’autres qui débarquent le matin même.
 - Des **bagages** qui allongent le temps entre l’atterrissage et la sortie publique.
 
-À Marseille, les deux portes d’entrée les plus fréquentes restent l’**aéroport Marseille Provence (MRS)** et la **gare Saint-Charles**. Un transfert réservé avec numéro de vol ou de train évite les files et les appels de dernière minute — détails sur [taxi aéroport Marseille](/services/taxi-aeroport-marseille) et [taxi gare Saint-Charles](/services/taxi-gare-saint-charles).
+À Marseille, les deux portes d’entrée les plus fréquentes restent l’**aéroport Marseille Provence (MRS)** et la **gare Saint-Charles**. Un transfert réservé avec numéro de vol ou de train évite les files et les appels de dernière minute — pour un [service de taxi pour l'aéroport Marseille Provence](/), ou pour le détail opérationnel MRS voir [taxi aéroport Marseille](/services/taxi-aeroport-marseille) et [taxi gare Saint-Charles](/services/taxi-gare-saint-charles).
 
 **Conseil pratique :** prévoyez une **marge** après l’heure d’arrivée théorique (bagages, contrôle, sortie). Pour un vol international, cette marge est souvent plus large que pour un TGV.
 

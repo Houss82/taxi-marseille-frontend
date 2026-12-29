@@ -899,7 +899,7 @@ export default function Home() {
                 href="/services/van-8-places"
                 className="font-semibold text-foreground underline-offset-2 hover:underline"
               >
-                Mercedes van 8 places
+                Taxi van Marseille
               </Link>{" "}
               pour familles et groupes.
             </p>

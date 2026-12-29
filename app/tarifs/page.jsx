@@ -68,7 +68,7 @@ export default function Pricing() {
                 href="/"
                 className="text-accent font-semibold underline-offset-2 hover:underline"
               >
-                réserver un taxi à Marseille
+                réserver un taxi pour l&apos;aéroport de Marseille
               </Link>{" "}
               depuis l&apos;accueil.
             </p>

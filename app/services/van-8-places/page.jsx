@@ -90,6 +90,10 @@ export default function Van8PlacesPage() {
       a: "Notre Mercedes van 8 places peut transporter jusqu’à 8 passagers selon la configuration et les bagages. Indiquez le nombre exact d’adultes, d’enfants et de valises lors de la réservation pour confirmer la faisabilité.",
     },
     {
+      q: "Peut-on réserver un taxi van pour 7 passagers à Marseille ?",
+      a: "Oui. Un taxi van pour 7 passagers à Marseille est tout à fait possible : nous confirmons la configuration selon le nombre d’adultes, d’enfants et de bagages. Pour un taxi van 7 places aéroport Marseille (arrivée ou départ MRS), précisez aussi le numéro de vol afin d’organiser la prise en charge.",
+    },
+    {
       q: "Peut-on réserver un taxi van depuis l’aéroport ou la gare de Marseille ?",
       a: "Oui. Nous assurons les transferts en taxi van depuis l’aéroport Marseille Provence (MRS) et la gare Saint-Charles, avec possibilité de pancarte nominative et adaptation en cas de retard de vol ou de train.",
     },
@@ -374,6 +378,35 @@ export default function Van8PlacesPage() {
             </Link>{" "}
             et les communes alentour (Aix, Cassis, Aubagne, La Ciotat selon
             devis).
+          </p>
+        </div>
+      </section>
+
+      {/* Capacité 7 / 8 places */}
+      <section className="py-16 bg-white border-b border-slate-100">
+        <div className="max-w-4xl mx-auto px-6 text-lg leading-relaxed text-gray-800">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
+            Taxi van 7 ou 8 places à Marseille
+          </h2>
+          <p className="mb-4">
+            La capacité utile d&apos;un{" "}
+            <strong>taxi van 7 places Marseille</strong> ou d&apos;un trajet à
+            8 passagers dépend avant tout du{" "}
+            <strong>nombre de voyageurs</strong> (passagers hors chauffeur) et
+            du <strong>volume de bagages</strong>. Avec peu de valises, sept ou
+            huit passagers peuvent voyager ensemble dans le même véhicule ; dès
+            que les soutes, poussettes ou sacs volumineux s&apos;ajoutent, nous
+            validons la configuration à la réservation pour garantir un
+            chargement confortable.
+          </p>
+          <p>
+            Pour un{" "}
+            <strong>taxi van 7 places aéroport Marseille</strong> (arrivée ou
+            départ MRS), indiquez le nombre exact de passagers, le type de
+            bagages et le numéro de vol : le chauffeur organise la prise en
+            charge au terminal et adapte l&apos;horaire en cas de retard. Même
+            logique depuis la gare Saint-Charles ou un hôtel du centre — un
+            seul créneau, un seul véhicule pour tout le groupe.
           </p>
         </div>
       </section>
@@ -671,6 +704,46 @@ export default function Van8PlacesPage() {
               </div>
             ))}
           </div>
+
+          <div className="mx-auto mt-14 max-w-3xl rounded-2xl border border-slate-200 bg-white p-8 shadow-sm text-left">
+            <h3 className="mb-4 text-2xl font-bold text-slate-900">
+              Port de croisière Marseille : J4 &amp; MPCT en van groupe
+            </h3>
+            <p className="leading-relaxed text-slate-700 mb-4">
+              Familles et groupes avec plusieurs valises apprécient un seul
+              véhicule pour rejoindre les terminaux de croisière{" "}
+              <strong>J4</strong> et <strong>MPCT</strong>. Nous organisons les
+              transferts depuis l&apos;
+              <Link
+                href="/services/taxi-aeroport-marseille"
+                className="font-semibold text-accent underline-offset-2 hover:underline"
+              >
+                aéroport Marseille Provence
+              </Link>{" "}
+              et depuis la{" "}
+              <Link
+                href="/services/taxi-gare-saint-charles"
+                className="font-semibold text-accent underline-offset-2 hover:underline"
+              >
+                gare Saint-Charles
+              </Link>
+              , avec une prise en charge calée sur votre horaire d&apos;embarquement
+              ou de débarquement.
+            </p>
+            <p className="leading-relaxed text-slate-700">
+              La réservation anticipée reste recommandée en haute saison et les
+              jours d&apos;escale chargés. Pour les accès terminaux, le
+              rendez-vous et l&apos;assistance bagages, voir aussi notre page{" "}
+              <Link
+                href="/services/port-de-croisieres"
+                className="font-semibold text-accent underline-offset-2 hover:underline"
+              >
+                taxi port de croisière Marseille
+              </Link>
+              .
+            </p>
+          </div>
+
           <div className="mt-12 text-center">
             <Button
               href="/reservation"

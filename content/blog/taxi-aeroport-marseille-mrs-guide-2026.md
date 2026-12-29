@@ -248,7 +248,7 @@ Vol international tôt : **prise en charge** à domicile ou hôtel avec **marge*
 - **[Secteur Joliette & Euroméditerranée](/secteurs/joliette-euromediterranee)** : quartier d'affaires, Docks et approches portuaires.
 - **[Réservation en ligne](/reservation)** : réserver en quelques clics.
 - **[Grille tarifaire](/tarifs)** : détail des options.
-- **[Accueil](/)** : tous nos services à Marseille.
+- **[Taxi Marseille aéroport](/)** : réserver un transfert MRS depuis l’accueil.
 
 ---
 

@@ -241,7 +241,14 @@ export default function TaxiGareSaintCharles() {
             >
               aéroport Marseille Provence
             </Link>
-            .
+            . Correspondance train ↔ vol : vous pouvez aussi{" "}
+            <Link
+              href="/"
+              className="font-semibold text-accent underline-offset-2 hover:underline"
+            >
+              réserver votre taxi entre la gare et l&apos;aéroport
+            </Link>{" "}
+            depuis l&apos;accueil.
           </p>
           <p className="mb-4">
             Le chauffeur peut vous récupérer à la sortie de la gare, vous aider
@@ -252,7 +259,7 @@ export default function TaxiGareSaintCharles() {
               href="/services/van-8-places"
               className="font-semibold text-accent underline-offset-2 hover:underline"
             >
-              van 8 places
+              taxi van 7 ou 8 places
             </Link>{" "}
             peut être proposé selon disponibilité.
           </p>
